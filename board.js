@@ -246,7 +246,7 @@ class Board {
 
     this.bubbles = [];
 
-    const sidePadding = 4;
+    const sidePadding = 0;
     const portrait = height > width;
     const topHud = portrait ? 90 : 110;
     const bottomHud = portrait ? 80 : 90;
@@ -255,8 +255,8 @@ class Board {
     const usableHeight = height - topHud - bottomHud;
 
     if(portrait){
-        this.cols = 10;
-        this.rows = 16;
+        this.cols = 9;
+        this.rows = 18;
     }else{
         this.cols = 32;
         this.rows = 18;
@@ -267,7 +267,7 @@ class Board {
         usableHeight / this.rows
     );
 
-    const radius = this.cell * 0.42;
+    const radius = this.cell * 0.46;
 
     const offsetX = (width - this.cols * this.cell) / 2;
     const offsetY = topHud + (usableHeight - this.rows * this.cell) / 2;
