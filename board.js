@@ -246,18 +246,17 @@ class Board {
 
     this.bubbles = [];
 
-    const topHud = 130;
-    const bottomHud = 90;
-    const sidePadding = 16;
+    const sidePadding = 4;
+    const portrait = height > width;
+    const topHud = portrait ? 90 : 110;
+    const bottomHud = portrait ? 80 : 90;
 
     const usableWidth = width - sidePadding * 2;
     const usableHeight = height - topHud - bottomHud;
 
-    const portrait = height > width;
-
     if(portrait){
-        this.cols = 18;
-        this.rows = 34;
+        this.cols = 10;
+        this.rows = 16;
     }else{
         this.cols = 32;
         this.rows = 18;
